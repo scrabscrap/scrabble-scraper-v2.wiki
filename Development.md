@@ -1,10 +1,8 @@
-# Use of GitHub Codespaces and GitPod
+# Use of GitHub Codespaces
 
-The configuration for using VS Code within GitHub Codespaces and GitPod is already provided.  
-To use this, simply click on one of the following buttons to start the corresponding environment:  
-[![Open in GitHub Codespaces](https://img.shields.io/badge/Open_in_GitHub_Codespaces-blue?logo=github)](https://codespaces.new/scrabscrap/scrabble-scraper-v2?quickstart=1)  
-[![Open in GitPod](https://img.shields.io/badge/Open_in_Gitpod-blue?logo=gitpod)](https://gitpod.io/#https://github.com/scrabscrap/scrabble-scraper-v2)
-
+The configuration for using VS Code within GitHub Codespaces is already provided.  
+To use this, simply click the following buttons to start:  
+[![Open in GitHub Codespaces](https://img.shields.io/badge/Open_in_GitHub_Codespaces-blue?logo=github)](https://codespaces.new/scrabscrap/scrabble-scraper-v2?quickstart=1)
 
 # Setting up a development system on macOS
 
