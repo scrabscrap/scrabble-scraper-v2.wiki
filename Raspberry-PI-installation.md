@@ -156,6 +156,7 @@ dtparam=spi=off
 dtoverlay=i2c-gpio,bus=3,i2c_gpio_delay_us=1,i2c_gpio_sda=5,i2c_gpio_scl=6
 
 #Power-LED ausschalten
+# comment out next line for Raspberry PI 4 
 dtparam=pwr_led_trigger=none
 dtparam=pwr_led_activelow=off
 
