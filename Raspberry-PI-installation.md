@@ -156,9 +156,8 @@ dtparam=spi=off
 dtoverlay=i2c-gpio,bus=3,i2c_gpio_delay_us=1,i2c_gpio_sda=5,i2c_gpio_scl=6
 
 #Power-LED ausschalten
-dtparam=pwr_led_activelow=off
 dtparam=pwr_led_trigger=none
-dtparam=act_led_activelow=off
+dtparam=pwr_led_activelow=off
 
 # Disable Bluetooth
 dtoverlay=disable-bt
