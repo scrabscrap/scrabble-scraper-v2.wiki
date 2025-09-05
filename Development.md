@@ -282,3 +282,8 @@ npm start
 
 Open in a browser:
 * `http://localhost:5173`
+
+# Generate Application Icons
+
+> [!Note]
+> [Favicon Generator](https://realfavicongenerator.net)
