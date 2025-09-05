@@ -1,3 +1,9 @@
+> [!Warning] 
+> This system is not hardened and must not be exposed directly to the Internet.
+> Administrative areas are not password-protected, which means unauthorized users could gain access to sensitive information.
+> 
+> For security reasons, ScrabScrap (Python and Flask Modules) should only be operated within a restricted intranet environment.
+
 # Preparations
 
 ## After setting up
