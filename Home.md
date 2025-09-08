@@ -19,12 +19,18 @@ Scrabble Scraper is a software designed to monitor a Scrabble game using a camer
 
 ## Table of Contents
 
-- [FAQ](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/FAQ)
-- [Development](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Development)
-- [Hardware Setup](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Hardware-Setup)
-- [GPIO Pin Layout](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/PIN-Layout)
-- [Raspberry Pi Installation](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Raspberry-PI-Installation)
-- [WiFi Configuration](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/WiFi-Configuration)
+### 📚 General
+&emsp; ❓ [FAQ](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/FAQ)  
+&emsp; ⚙️ [Installation](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Raspberry-Pi-Installation)  
+&emsp; 📡 [WiFi Configuration](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/WiFi-Configuration)  
+&emsp; 📝 [Admin Interface "Edit Moves"](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Admin-Interface-Edit-Moves)  
+
+### 🏗 Hardware
+&emsp; 🔩 [Hardware Setup](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Hardware-Setup)  
+
+### 🛠 Development
+&emsp; 💻 [Development](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Development)  
+&emsp; 🔌 [GPIO Pin Layout](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/PIN-Layout)  
 
 ## Getting Started
 
