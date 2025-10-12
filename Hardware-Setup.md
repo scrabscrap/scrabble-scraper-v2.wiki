@@ -145,8 +145,6 @@ The RTC is connected parallel to OLED1.
 
 # ScrabScrap Case Version 2
 
-:wrench: in progress
-
 ## Case Components
 
 <img src="./assets/images/case-1.jpeg" height="500px" alt="Wooden case components">
@@ -158,6 +156,19 @@ Dimensions
 * 2 * 360 x 30 mm - Front / Back ( 20° )
 * 1 * 360 x 120 mm - Bottom
 * 2 * 30/70 x 125 mm - Side
+
+
+<img src="./assets/pdf/ScrabScrap_Skizze.png" height="500px" alt="Wooden case sketch">
+
+*Wooden case sketch*
+
+## Downloads
+
+- [Case as sketch (PDF)](./assets/pdf/ScrabScrap_Skizze.pdf)
+- [Case as Affinity Designer](./assets/pdf/ScrabScrap.apub)
+- [Case as Adobe Illustrator](./assets/pdf/ScrabScrap.ai)
+- [Case as PDF A3](./assets/pdf/ScrabScrap_A3.pdf)
+- [Case as PDF small file size](./assets/pdf/ScrabScrap_Web.pdf)
 
 
 ## Cable management
