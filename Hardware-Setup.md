@@ -184,6 +184,25 @@ Dimensions
 *Wiring layout inside the case*
 
 
+## Front view
+
+<img src="./assets/images/case-front.jpeg" height="300px" alt="Front view">
+
+*Front view*
+
+## Side view
+
+<img src="./assets/images/case-side.jpeg" height="300px" alt="Front view">
+
+*Side view*
+
+## Rear view
+
+<img src="./assets/images/case-rear.jpeg" height="300px" alt="Rear view">
+
+*Rear view*
+
+
 # Camera Case 3D Model
 
 :wrench: in progress
