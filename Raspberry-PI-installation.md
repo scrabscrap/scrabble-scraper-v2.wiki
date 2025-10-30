@@ -47,7 +47,7 @@ The next step is to install general tools.
 ## Install Git and Python
 
 ```bash
-sudo apt-get install -y git python3-venv python3-dev i2c-tools dnsmasq
+sudo apt-get install -y git python3-venv python3-dev i2c-tools
 #install picamera2 without gui
 sudo apt install -y python3-picamera2 --no-install-recommends
 ```
@@ -187,14 +187,21 @@ max_framebuffers=2
 Create a WiFi Hotspot named "ScrabScrap" with NetworkManager
 
 ```bash
-sudo nmcli dev wifi hotspot ifname wlan0 con-name ScrabScrap ssid ScrabScrap password scrabscrap
+sudo nmcli con add type wifi ifname wlan0 mode ap con-name ScrabScrap ssid "ScrabScrap" \
+ 802-11-wireless.band bg 802-11-wireless.channel 3 wifi-sec.key-mgmt wpa-psk wifi-sec.psk "scrabscrap" \
+ ipv4.method shared ipv4.address 10.0.0.1/24 ipv6.method disabled autoconnect false
 ```
 
-Disable dnsmasq
+Remove dnsmasq, if installed
 
 ```bash
-sudo service dnsmasq stop
-sudo systemctl disable dnsmasq
+sudo apt purge dnsmasq
+```
+
+Restart NetworkManager
+
+```bash
+sudo systemctl restart NetworkManager
 ```
 
 # Miscellaneous
