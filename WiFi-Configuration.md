@@ -4,7 +4,7 @@ If ScrabScrap does not detect a known WiFi network, a hotspot can be started by 
 To add a new WiFi network, follow these steps:
 
 1.	Connect the local computer to the ScrabScrap WiFi network (default password: scrabscrap).
-2.	Open a web browser and navigate to http://10.42.0.1:5050.
+2.	Open a web browser and navigate to http://10.0.0.1:5050.
 3.	The ScrabScrap configuration page will be displayed.
 4.	Navigate to “Settings” -> “WiFi”.
 5.  If the desired WiFi network is not listed, perform a Scan first.
