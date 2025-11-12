@@ -10,6 +10,7 @@
 &emsp; 🔩 [Hardware Setup](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Hardware-Setup)  
 
 ### 🛠 Development
+&emsp; 📋 [Architecture](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Architecture)  
 &emsp; 💻 [Development](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/Development)  
 &emsp; 🔌 [GPIO Pin Layout](https://github.com/scrabscrap/scrabble-scraper-v2/wiki/PIN-Layout)  
 

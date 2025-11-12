@@ -34,7 +34,7 @@ Scrabble Scraper is a software designed to monitor a Scrabble game using a camer
 
 ## Getting Started
 
-To get started with the Scrabble Scorekeeper, follow these steps:  
+To get started with the Scrabble Scrape, follow these steps:  
 1. **Set up the Hardware**  
    Assemble the aluminum frame, attach the Raspberry Pi, display, buttons, and camera.
 2. **Install the Software**  
