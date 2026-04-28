@@ -219,7 +219,7 @@ dtoverlay=i2c-rtc,ds3231
 boot_delay=0
 ```
 
-optimize boot time: add `quiet` to `/boot/firmware/cmdline.txt`
+optimize boot time: add `quiet noatime` to `/boot/firmware/cmdline.txt`
 
 
 # HotSpot
