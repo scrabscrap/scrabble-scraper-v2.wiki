@@ -281,6 +281,32 @@ Read the time directly from the RTC module
 sudo hwclock -v -r
 ```
 
+If RTC ds3231 is not found, the driver is not available within the kernel.
+
+
+Try to fix it with: 
+
+#### `/boot/firmware/config.txt`
+
+```
+## RTC
+dtoverlay=i2c-rtc,ds1307
+```
+
+#### `/etc/rc.local`
+
+```
+#!/bin/sh -e
+# This script is executed at the end of each multiuser runlevel.
+# Make sure that the script will "exit 0" on success or any other
+# value on error.
+
+# Register DS3231 RTC on I2C bus 1
+echo ds3231 0x68 > /sys/bus/i2c/devices/i2c-1/new_device 2>/dev/null || true
+
+exit 0
+```
+
 ## Install Tailscale
 
 Install via ScrabScrap Admin-GUI:
