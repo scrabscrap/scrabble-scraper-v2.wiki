@@ -185,13 +185,12 @@ Supporting additional Scrabble boards requires modifying:
 	1.	Turn it off and on again.
 	2.	If the issue persists, check WiFi settings.
 
-## FTP/HTTP Upload not working
+## HTTP Upload not working
 
 * Check scrabble.ini:
   ```text
   [output]
   upload_server = True
-  upload_modus = http / ftp
   ```
 * Check upload-secret.ini:
   ```text
