@@ -203,6 +203,12 @@ disable_overscan=1
 # Run as fast as firmware / board allows
 arm_boost=1
 
+## RTC
+dtoverlay=i2c-rtc,ds3231
+
+## optimize boot time
+boot_delay=0
+
 [cm4]
 # Enable host mode on the 2711 built-in XHCI USB controller.
 # This line should be removed if the legacy DWC2 controller is required
@@ -212,11 +218,6 @@ otg_mode=1
 [cm5]
 dtoverlay=dwc2,dr_mode=host
 
-## RTC
-dtoverlay=i2c-rtc,ds3231
-
-## optimize boot time
-boot_delay=0
 ```
 
 optimize boot time: add `quiet noatime` to `/boot/firmware/cmdline.txt`
