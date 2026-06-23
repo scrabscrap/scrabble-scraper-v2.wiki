@@ -135,7 +135,7 @@ to configure the user's crontab entries:
 crontab -u pi ~/scrabble-scraper-v2/scripts/config/crontab.user
 ```
 
-# set boot/config.txt (bullseye) or boot/firmware/config.txt (bookworm)
+# set boot/config.txt (bullseye) or boot/firmware/config.txt (bookworm/trixie)
 
 - i2c with baud rate 400000
 - spi=off
@@ -143,7 +143,7 @@ crontab -u pi ~/scrabble-scraper-v2/scripts/config/crontab.user
 - Switch off power LED
 - Bluetooth off
 - Audio off
-- camera framebuffer and memory (only bookworm)
+- camera framebuffer and memory (only bookworm/trixie)
 
 ```text
 # Uncomment some or all of these to enable the optional hardware interfaces
@@ -175,7 +175,7 @@ dtoverlay=disable-bt
 # Enable audio (loads snd_bcm2835)
 dtparam=audio=off
 
-#### only bookworm ####
+#### only bookworm/trixie ####
 # Enable DRM VC4 V3D driver
 # increase cma video ram
 dtoverlay=vc4-kms-v3d,cma-320 
@@ -230,7 +230,7 @@ Create a WiFi Hotspot named "ScrabScrap" with NetworkManager
 ```bash
 sudo nmcli con add type wifi ifname wlan0 mode ap con-name ScrabScrap ssid "ScrabScrap" \
  802-11-wireless.band bg 802-11-wireless.channel 3 wifi-sec.key-mgmt wpa-psk wifi-sec.psk "scrabscrap" \
- ipv4.method shared ipv4.address 10.0.0.1/24 ipv6.method disabled autoconnect false
+ ipv4.method shared ipv4.address 10.0.0.1/24 ipv6.method disabled autoconnect true connection.autoconnect-priority -1
 ```
 
 Remove dnsmasq, if installed
