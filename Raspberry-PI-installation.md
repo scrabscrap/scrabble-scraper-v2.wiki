@@ -218,6 +218,7 @@ otg_mode=1
 [cm5]
 dtoverlay=dwc2,dr_mode=host
 
+[all]
 ```
 
 optimize boot time: add `quiet noatime` to `/boot/firmware/cmdline.txt`
@@ -227,10 +228,12 @@ optimize boot time: add `quiet noatime` to `/boot/firmware/cmdline.txt`
 
 Create a WiFi Hotspot named "ScrabScrap" with NetworkManager
 
+## Rasberry OS Bookworm
+
 ```bash
 sudo nmcli con add type wifi ifname wlan0 mode ap con-name ScrabScrap ssid "ScrabScrap" \
  802-11-wireless.band bg 802-11-wireless.channel 3 wifi-sec.key-mgmt wpa-psk wifi-sec.psk "scrabscrap" \
- ipv4.method shared ipv4.address 10.0.0.1/24 ipv6.method disabled autoconnect true connection.autoconnect-priority -1
+ ipv4.method shared ipv4.address 10.0.0.1/24 ipv6.method disabled autoconnect false
 ```
 
 Remove dnsmasq, if installed
@@ -239,7 +242,16 @@ Remove dnsmasq, if installed
 sudo apt purge dnsmasq
 ```
 
-Restart NetworkManager
+## Rasberry OS Trixie
+
+Currently, it is not possible to configure an access point with a password in Trixie. Therefore, you should carefully consider whether to enable AP mode.
+
+```bash
+sudo nmcli con add type wifi ifname wlan0 mode ap con-name ScrabScrap ssid "ScrabScrap" \
+ ipv4.method shared ipv4.address 10.0.0.1/24 ipv6.method disabled autoconnect false
+```
+
+## Restart NetworkManager
 
 ```bash
 sudo systemctl restart NetworkManager
