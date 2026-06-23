@@ -2,12 +2,12 @@
 > [!IMPORTANT]
 > The installation of ScrabScrap under 32-bit operating system and Python < 3.11 is no longer supported.
 
-# Basic installation Raspberry OS (64-bit; Bookworm)
+# Basic installation Raspberry OS (64-bit; Bookworm/Trixie)
 
-The creation of the SD card using "Raspberry Pi Imager". Select the image "Raspberry OS (64-bit) Lite - Debian Bookworm".
+The creation of the SD card using "Raspberry Pi Imager". Select the image "Raspberry OS (64-bit) Lite - Debian Bookworm/Trixie".
 
 > [!IMPORTANT]
-> install Raspberry OS Lite Bookworm in 64-bit!
+> install Raspberry OS Lite Bookworm/Trixie in 64-bit!
 
 When creating the SD card, configure the following options
 
@@ -261,6 +261,8 @@ Add (using: DS3231 RTC)
 dtoverlay=i2c-rtc,ds3231
 ```
 
+### Raspberry OS Bookworm
+
 ```bash
 sudo reboot
 sudo apt -y remove fake-hwclock
@@ -276,37 +278,28 @@ Comment out
 #fi
 ```
 
+### Raspberry OS Trixie
+
+To install command `hwclock` use
+
+```bash
+sudo apt install util-linux-extra
+```
+
+### Test RTC
+
 Read the time directly from the RTC module
 
 ```bash
 sudo hwclock -v -r
 ```
 
-If RTC ds3231 is not found, the driver is not available within the kernel.
+Check rtc usage
 
-
-Try to fix it with: 
-
-#### `/boot/firmware/config.txt`
-
-```
-## RTC
-dtoverlay=i2c-rtc,ds1307
+```bash
+timedatectl
 ```
 
-#### `/etc/rc.local`
-
-```
-#!/bin/sh -e
-# This script is executed at the end of each multiuser runlevel.
-# Make sure that the script will "exit 0" on success or any other
-# value on error.
-
-# Register DS3231 RTC on I2C bus 1
-echo ds3231 0x68 > /sys/bus/i2c/devices/i2c-1/new_device 2>/dev/null || true
-
-exit 0
-```
 
 ## Install Tailscale
 
